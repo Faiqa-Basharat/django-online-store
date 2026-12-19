@@ -1,0 +1,126 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zaman Horology</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  <link rel="stylesheet" href="{% static 'css/cart.css' %}">
+</head>
+<body>
+  <header class="site-header">
+   <div class="container navbar">
+    <h2>Zaman Horology</h2>
+   <nav aria-label="Primary Navigation">
+    -<ul class="nav-links">
+    <li><a href="{% url 'home' %}">Home</a></li>
+    <li><a href="{% url 'product' %}">Product Detail</a></li>
+    <li><a href="{% url 'cart' %}">Cart</a></li>
+    <li><a href="{% url 'checkout' %}">Checkout</a></li>
+</ul>
+   </nav>
+    <a href="cart.html" class="nav-cart-btn">Cart</a>
+    </div>
+  </header>
+<!-- cart table -->
+<main>
+  <section class="cart">
+    <table class="cart-table">
+      <thead>
+        <tr>
+          <th>Timepiece</th>
+          <th>Price</th>
+          <th>Quantity</th>
+          <th>Subtotal</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="item">
+            <img src="{% static 'images/watch-cobalt-chrono.jpg' %}" alt="Margalla Emerald Chronograph watch" />
+            <a href="product.html">Margalla Emerald Chronograph</a>
+            <p>Emerald / Saddle Brown · 40 mm</p>
+          </td>
+          <td>Rs 28,500</td>
+          <td>1</td>
+          <td><strong>Rs 28,500</strong></td>
+        </tr>
+        <tr>
+          <td class="item">
+            <img src="{% static 'images/watch-obsidian-auto.jpg' %}" alt="Obsidian Automatic Dress watch" />
+            <a href="product.html">Obsidian Automatic Dress</a>
+            <p>Obsidian / Black Calf · 39 mm</p>
+          </td>
+          <td>Rs 24,990</td>
+          <td>2</td>
+          <td><strong>Rs 49,980</strong></td>
+        </tr>
+        <tr>
+          <td class="item">
+            <img src="{% static 'images/khaki.jpg' %}" alt="Karakoram Field Khaki watch" />
+            <a href="product.html">Karakoram Field Khaki</a>
+            <p>Khaki Canvas · 38 mm</p>
+          </td>
+          <td>Rs 16,499</td>
+          <td>1</td>
+          <td><strong>Rs 16,499</strong></td>
+        </tr>
+      </tbody>
+    </table>
+<!-- cart right side summary -->
+    <div class="summary">
+      <h2>Order Summary</h2>
+      <div class="row">
+        <p>Subtotal (4 items)</p>
+        <p>Rs 94,979</p>
+      </div>
+      <div class="row">
+        <p>Delivery Charges</p>
+        <p>Rs 500</p>
+      </div>
+      <div class="row total">
+        <p>Grand Total</p>
+        <p>Rs 95,479</p>
+      </div>
+      <a href="checkout.html" class="btn">Proceed to Checkout</a>
+      <p class="note">Insured nationwide courier within 2–4 business days.</p>
+    </div>
+  </section>
+</main>
+
+  <!-- footer -->
+<footer class="site-footer">
+  <div class="container">
+   <div class="footer-grid">
+    <div>
+     <h2 class="footer-brand">Zaman Horology</h2>
+     <p class="footer-copy">Independent watchmakers crafting reliable mechanical and quartz timepieces with sapphire crystal and nationwide Cash on Delivery across Pakistan.</p>
+     </div>
+     <div>
+      <h3 class="footer-heading">Store Pages</h3>
+      <ul class="footer-list">
+    <li><a href="{% url 'home' %}">Home Catalog</a></li>
+    <li><a href="{% url 'product' %}">Product Detail</a></li>
+    <li><a href="{% url 'cart' %}">Shopping Cart</a></li>
+    <li><a href="{% url 'checkout' %}">Checkout</a></li>
+</ul>
+     </div>
+  <div>
+   <h3 class="footer-heading">Boutiques & Care</h3>
+   <ul class="footer-list">
+    <li>Gulberg III, Lahore</li>
+    <li>Clifton Block 4, Karachi</li>
+    <li>support@zamanhorology.pk</li>
+    <li>Mon–Sat · 11:00 AM – 8:00 PM</li>
+   </ul>
+ </div>
+</div>
+<div class="footer-bottom">
+  <span> © 2026 Zaman Horology. All rights reserved.</span>
+  <span>Prices in PKR · 2-Year Movement Warranty</span>
+</div>
+</div>
+</footer>
+</body>
+</html>

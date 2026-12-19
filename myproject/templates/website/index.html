@@ -1,0 +1,281 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zaman Horology</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+  <header class="site-header">
+   <div class="container navbar">
+    <h2>Zaman Horology</h2>
+   <nav aria-label="Primary Navigation">
+    <ul class="nav-links">
+    <li><a href="{% url 'home' %}">Home</a></li>
+    <li><a href="{% url 'product' %}">Product Detail</a></li>
+    <li><a href="{% url 'cart' %}">Cart</a></li>
+    <li><a href="{% url 'checkout' %}">Checkout</a></li>
+</ul>
+   </nav>
+    <a href="cart.html" class="nav-cart-btn">Cart</a>
+    </div>
+  </header>
+<main>
+<!-- Hero Section -->
+ <section>
+  <div class="center">
+    <p class="small">2026 Mechanical Collection</p>
+    <h2>Precision Timekeeping, Crafted for Everyday Legacy</h2>
+    <p class="light">Discover sapphire-crystal chronographs, slim heritage dress pieces, and 300M marine divers calibrated for enduring accuracy across Pakistan.</p>
+  <div class="hero-buttons">
+    <a href="#collection" class="btn btn-primary">Explore Collection</a>
+    <a href="product.html" class="btn btn-hero-outline">View Signature Watch</a>
+  </div>
+  <!-- <img src="hero-watch.jpg" alt="Blue dial steel watch on dark slate rock" class="hero-img"> -->
+  </div>
+ </section>
+
+ <!-- Collection -->
+  <section class="collection" id="collection">
+    <div class="section-header">
+    <div>
+     <p class="green">Curated Highlights</p>
+     <h2 class="section-title">Featured Collections</h2>
+    </div>
+    <p class="section-subtitle">
+      Hand-assembled cases in 316L stainless steel, brushed gold, and grade-5 titanium.
+    </p>
+    </div>
+
+ <div class="collection-grid">
+  <div class="card1">
+    <img src="{% static 'images/collection1.jpg' %}" alt="Blue automatic chronograph watch">
+    <p class="green">Signature Series</p>
+    <h3>Automatic Chronographs</h3>
+    <p class="light">Sunray dials paired with dual sub-registers and hand-stitched full-grain leather.</p>
+    <a href="product.html">Inspect Model →</a>
+  </div>
+
+  <div class="card2">
+    <img src="{% static 'images/collection2.jpg' %}" alt="Gold heritage dress watch">
+    <p class="green">Formal Attire</p>
+    <h3>Heritage Dress Watches</h3>
+    <p class="light">Slim 8.5mm profiles built to slip effortlessly beneath crisp tailored cuffs.</p>
+    <a href="product.html">Inspect Model →</a>
+  </div>
+
+  <div class="card3">
+    <img src="{% static 'images/collection3.jpg' %}" alt="Blue dial coastal diver watch">
+    <p class="green">Marine Instrument</p>
+    <h3>300M Coastal Divers</h3>
+    <p class="light">Unidirectional ceramic bezels, screw-down crowns, and luminous baton markers.</p>
+    <a href="product.html">Inspect Model →</a>
+  </div>
+ </div>
+</section>
+
+<!-- Products -->
+<section class="products">
+  <div class="container">
+    <div class="headings">
+      <p class="green">Complete Catalog</p>
+      <h2 class="section-title">All 12 Timepieces</h2>
+    </div>
+
+    <div class="product-grid">
+
+      <div class="product-card">
+        <span class="sale-badge">SALE</span>
+        <div class="product-card-body">
+          <img src="{% static 'images/watch-cobalt-chrono.jpg' %}" alt="Margalla Emerald Chronograph">
+          <span class="product-category">Chronograph · 40mm</span>
+          <h3 class="product-title">Margalla Emerald Chronograph</h3>
+          <div class="product-price-row">
+            <span class="product-price">Rs 28,500</span>
+            <span class="product-old-price">Rs 34,000</span>
+          </div>
+          <a href="product.html" class="btn-view">View</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-card-body">
+          <img src="{% static 'images/watch1.jpg' %}" alt="Obsidian Automatic Dress">
+          <span class="product-category">Automatic · 39mm</span>
+          <h3 class="product-title">Obsidian Automatic Dress</h3>
+          <div class="product-price-row">
+            <span class="product-price">Rs 24,990</span>
+          </div>
+          <a href="product.html" class="btn-view">View</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <span class="sale-badge">SALE</span>
+        <div class="product-card-body">
+          <img src="{% static 'images/watch-gold-heritage.jpg' %}" alt="Lahore Heritage Gold">
+          <span class="product-category">Heritage · 38mm</span>
+          <h3 class="product-title">Lahore Heritage Gold</h3>
+          <div class="product-price-row">
+            <span class="product-price">Rs 21,500</span>
+            <span class="product-old-price">Rs 26,000</span>
+          </div>
+          <a href="product.html" class="btn-view">View</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-card-body">
+          <img src="{% static 'images/images.jpg' %}" alt="Arabian Sea Diver 300M">
+          <span class="product-category">Diver · 42mm</span>
+          <h3 class="product-title">Arabian Sea Diver 300M</h3>
+          <div class="product-price-row">
+            <span class="product-price">Rs 32,000</span>
+          </div>
+          <a href="product.html" class="btn-view">View</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-card-body">
+          <img src="{% static 'images/watch-moonphase-silver.jpg' %}" alt="Silver Moonphase Classic">
+          <span class="product-category">Moonphase · 40mm</span>
+          <h3 class="product-title">Silver Moonphase Classic</h3>
+          <div class="product-price-row">
+            <span class="product-price">Rs 36,500</span>
+          </div>
+          <a href="product.html" class="btn-view">View</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <span class="sale-badge">SALE</span>
+        <div class="product-card-body">
+          <img src="{% static 'images/khaki.jpg' %}" alt="Karakoram Field Khaki">
+          <span class="product-category">Field Auto · 38mm</span>
+          <h3 class="product-title">Karakoram Field Khaki</h3>
+          <div class="product-price-row">
+            <span class="product-price">Rs 16,499</span>
+            <span class="product-old-price">Rs 19,500</span>
+          </div>
+          <a href="product.html" class="btn-view">View</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-card-body">
+          <img src="{% static 'images/indus.jpg' %}" alt="Indus Pilot GMT Dual-Time">
+          <span class="product-category">Aviation GMT · 41mm</span>
+          <h3 class="product-title">Indus Pilot GMT Dual-Time</h3>
+          <div class="product-price-row">
+            <span class="product-price">Rs 29,990</span>
+          </div>
+          <a href="product.html" class="btn-view">View</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-card-body">
+          <img src="{% static 'images/rose--ultra.jpg' %}" alt="Shalimar Rose Ultra-Thin">
+          <span class="product-category">Ultra-Thin · 38mm</span>
+          <h3 class="product-title">Shalimar Rose Ultra-Thin</h3>
+          <div class="product-price-row">
+            <span class="product-price">Rs 18,750</span>
+          </div>
+          <a href="product.html" class="btn-view">View</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <span class="sale-badge">SALE</span>
+        <div class="product-card-body">
+          <img src="{% static 'images/skeleton.jpg' %}" alt="Bolan Titanium Skeleton">
+          <span class="product-category">Skeleton · 42mm</span>
+          <h3 class="product-title">Bolan Titanium Skeleton</h3>
+          <div class="product-price-row">
+            <span class="product-price">Rs 41,000</span>
+            <span class="product-old-price">Rs 47,500</span>
+          </div>
+          <a href="product.html" class="btn-view">View</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-card-body">
+          <img src="{% static 'images/marine.jpg' %}" alt="Gwadar Bronze Marine">
+          <span class="product-category">Marine · 41mm</span>
+          <h3 class="product-title">Gwadar Bronze Marine</h3>
+          <div class="product-price-row">
+            <span class="product-price">Rs 31,499</span>
+          </div>
+          <a href="product.html" class="btn-view">View</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-card-body">
+          <img src="{% static 'images/alabaster.jpg' %}" alt="Hunza Ceramic Alabaster">
+          <span class="product-category">Ceramic · 37mm</span>
+          <h3 class="product-title">Hunza Ceramic Alabaster</h3>
+          <div class="product-price-row">
+            <span class="product-price">Rs 19,990</span>
+          </div>
+          <a href="product.html" class="btn-view">View</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-card-body">
+          <img src="{% static 'images/tank.jpg' %}" alt="Badshahi Classique Tank">
+          <span class="product-category">Classique · 34mm</span>
+          <h3 class="product-title">Badshahi Classique Tank</h3>
+          <div class="product-price-row">
+            <span class="product-price">Rs 22,500</span>
+          </div>
+          <a href="product.html" class="btn-view">View</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- footer -->
+
+<footer class="site-footer">
+  <div class="container">
+   <div class="footer-grid">
+    <div>
+     <h2 class="footer-brand">Zaman Horology</h2>
+     <p class="footer-copy">Independent watchmakers crafting reliable mechanical and quartz timepieces with sapphire crystal and nationwide Cash on Delivery across Pakistan.</p>
+     </div>
+     <div>
+      <h3 class="footer-heading">Store Pages</h3>
+      <ul class="footer-list">
+    <li><a href="{% url 'home' %}">Home Catalog</a></li>
+    <li><a href="{% url 'product' %}">Product Detail</a></li>
+    <li><a href="{% url 'cart' %}">Shopping Cart</a></li>
+    <li><a href="{% url 'checkout' %}">Checkout</a></li>
+</ul>
+     </div>
+  <div>
+   <h3 class="footer-heading">Boutiques & Care</h3>
+   <ul class="footer-list">
+    <li>Gulberg III, Lahore</li>
+    <li>Clifton Block 4, Karachi</li>
+    <li>support@zamanhorology.pk</li>
+    <li>Mon–Sat · 11:00 AM – 8:00 PM</li>
+   </ul>
+ </div>
+</div>
+<div class="footer-bottom">
+  <span> © 2026 Zaman Horology. All rights reserved.</span>
+  <span>Prices in PKR · 2-Year Movement Warranty</span>
+</div>
+</div>
+</footer>
+</body>
+</html>

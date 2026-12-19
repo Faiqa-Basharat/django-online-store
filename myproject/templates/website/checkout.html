@@ -1,0 +1,151 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zaman Horology</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  <link rel="stylesheet" href="{% static 'css/checkout.css' %}">
+</head>
+<body>
+  <header class="site-header">
+   <div class="container navbar">
+    <h2>Zaman Horology</h2>
+   <nav aria-label="Primary Navigation">
+    <ul class="nav-links">
+    <li><a href="{% url 'home' %}">Home</a></li>
+    <li><a href="{% url 'product' %}">Product Detail</a></li>
+    <li><a href="{% url 'cart' %}">Cart</a></li>
+    <li><a href="{% url 'checkout' %}">Checkout</a></li>
+</ul>
+   </nav>
+    <a href="cart.html" class="nav-cart-btn">Cart</a>
+    </div>
+  </header>
+
+<!-- Page title -->
+  <main>
+  <section class="page-banner">
+    <div class="container">
+      <h1>Checkout</h1>
+    </div>
+  </section>
+
+  <!-- Checkout -->
+  <section class="checkout container">
+
+    <!-- Left side: form -->
+    <form class="checkout-form" action="index.html" method="get">
+      <h2>Delivery & Payment Details</h2>
+
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="e.g. Ayesha Siddiqui" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="0300-1234567" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="ayesha@example.pk" required>
+
+      <label for="city">City</label>
+      <select id="city" name="city" required>
+        <option value="">Select your city</option>
+        <option value="lahore">Lahore</option>
+        <option value="karachi">Karachi</option>
+        <option value="islamabad">Islamabad</option>
+        <option value="rawalpindi">Rawalpindi</option>
+        <option value="faisalabad">Faisalabad</option>
+        <option value="multan">Multan</option>
+        <option value="peshawar">Peshawar</option>
+        <option value="quetta">Quetta</option>
+        <option value="sialkot">Sialkot</option>
+      </select>
+
+      <label for="address">Full Delivery Address</label>
+      <textarea id="address" name="address" rows="3" placeholder="House number, street, area, nearest landmark" required></textarea>
+
+      <h3>Payment Method</h3>
+      <label class="payment">
+        <input type="radio" name="payment" value="cod" checked>
+        Cash on Delivery (Pay upon parcel inspection)
+      </label>
+      <label class="payment">
+        <input type="radio" name="payment" value="card">
+        Card (Visa / Mastercard / PayPak)
+      </label>
+
+      <button type="submit" class="btn">Place Order</button>
+    </form>
+
+    <!-- Right side: order summary -->
+    <div class="summary">
+      <h2>Order Summary</h2>
+
+      <div class="row">
+        <p>Margalla Emerald Chronograph × 1</p>
+        <p>Rs 28,500</p>
+      </div>
+      <div class="row">
+        <p>Obsidian Automatic Dress × 2</p>
+        <p>Rs 49,980</p>
+      </div>
+      <div class="row">
+        <p>Karakoram Field Khaki × 1</p>
+        <p>Rs 16,499</p>
+      </div>
+      <div class="row">
+        <p>Subtotal</p>
+        <p>Rs 94,979</p>
+      </div>
+      <div class="row">
+        <p>Delivery Charges</p>
+        <p>Rs 500</p>
+      </div>
+      <div class="row total">
+        <p>Grand Total</p>
+        <p>Rs 95,479</p>
+      </div>
+
+      <p class="note">Need to change quantities? <a href="cart.html">Return to Cart</a></p>
+    </div>
+
+  </section>
+</main>
+ 
+<!-- footer -->
+
+<footer class="site-footer">
+  <div class="container">
+   <div class="footer-grid">
+    <div>
+     <h2 class="footer-brand">Zaman Horology</h2>
+     <p class="footer-copy">Independent watchmakers crafting reliable mechanical and quartz timepieces with sapphire crystal and nationwide Cash on Delivery across Pakistan.</p>
+     </div>
+     <div>
+      <h3 class="footer-heading">Store Pages</h3>
+      <ul class="footer-list">
+    <li><a href="{% url 'home' %}">Home Catalog</a></li>
+    <li><a href="{% url 'product' %}">Product Detail</a></li>
+    <li><a href="{% url 'cart' %}">Shopping Cart</a></li>
+    <li><a href="{% url 'checkout' %}">Checkout</a></li>
+</ul>
+     </div>
+  <div>
+   <h3 class="footer-heading">Boutiques & Care</h3>
+   <ul class="footer-list">
+    <li>Gulberg III, Lahore</li>
+    <li>Clifton Block 4, Karachi</li>
+    <li>support@zamanhorology.pk</li>
+    <li>Mon–Sat · 11:00 AM – 8:00 PM</li>
+   </ul>
+ </div>
+</div>
+<div class="footer-bottom">
+  <span> © 2026 Zaman Horology. All rights reserved.</span>
+  <span>Prices in PKR · 2-Year Movement Warranty</span>
+</div>
+</div>
+</footer>
+</body>
+</html>

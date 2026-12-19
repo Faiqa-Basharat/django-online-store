@@ -1,0 +1,96 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zaman Horology</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  <link rel="stylesheet" href="{% static 'css/product.css' %}">
+</head>
+<body>
+  <header class="site-header">
+   <div class="container navbar">
+    <h2>Zaman Horology</h2>
+   <nav aria-label="Primary Navigation">
+    <ul class="nav-links">
+    <li><a href="{% url 'home' %}">Home</a></li>
+    <li><a href="{% url 'product' %}">Product Detail</a></li>
+    <li><a href="{% url 'cart' %}">Cart</a></li>
+    <li><a href="{% url 'checkout' %}">Checkout</a></li>
+</ul>
+   </nav>
+    <a href="cart.html" class="nav-cart-btn">Cart</a>
+    </div>
+  </header>
+<!-- Details -->
+<section class="card">
+  <img src="{% static 'images/marine.jpg' %}" alt="Margalla Emerald Chronograph" />
+
+  <form class="info" action="cart.html" method="get">
+    <p class="small">Signature Chronograph Series · In Stock</p>
+    <h3>Margalla Emerald Chronograph</h3>
+
+    <div class="price">
+      <p class="new">Rs 28,500</p>
+      <del class="old">Rs 34,000</del>
+      <p class="save">Save Rs 5,500</p>
+    </div>
+
+    <p class="explanation">
+      Crafted with a brushed 316L stainless steel case and a deep emerald sunray dial, the Margalla Chronograph pairs twin elapsed-minute sub-registers with a quick-release Italian saddle leather strap. Protected by anti-reflective sapphire crystal and backed by a 2-year calibration guarantee.
+    </p>
+
+    <p class="small">Dial & Strap Colour</p>
+    <label><input type="radio" name="colour" value="emerald" checked /> Emerald / Saddle Brown</label>
+    <label><input type="radio" name="colour" value="obsidian" /> Obsidian / Black Calf</label>
+    <label><input type="radio" name="colour" value="midnight" /> Midnight / Brushed Steel</label>
+
+    <p class="small">Case Diameter</p>
+    <label><input type="radio" name="size" value="38" /> 38 mm</label>
+    <label><input type="radio" name="size" value="40" checked /> 40 mm</label>
+    <label><input type="radio" name="size" value="42" /> 42 mm</label>
+
+    <p class="small">Quantity</p>
+    <input type="number" name="quantity" min="1" max="10" value="1" />
+
+    <button type="submit">Add to Cart</button>
+  </form>
+</section>
+
+<!-- footer -->
+
+<footer class="site-footer">
+  <div class="container">
+   <div class="footer-grid">
+    <div>
+     <h2 class="footer-brand">Zaman Horology</h2>
+     <p class="footer-copy">Independent watchmakers crafting reliable mechanical and quartz timepieces with sapphire crystal and nationwide Cash on Delivery across Pakistan.</p>
+     </div>
+     <div>
+      <h3 class="footer-heading">Store Pages</h3>
+      <ul class="footer-list">
+    <li><a href="{% url 'home' %}">Home Catalog</a></li>
+    <li><a href="{% url 'product' %}">Product Detail</a></li>
+    <li><a href="{% url 'cart' %}">Shopping Cart</a></li>
+    <li><a href="{% url 'checkout' %}">Checkout</a></li>
+</ul>
+     </div>
+  <div>
+   <h3 class="footer-heading">Boutiques & Care</h3>
+   <ul class="footer-list">
+    <li>Gulberg III, Lahore</li>
+    <li>Clifton Block 4, Karachi</li>
+    <li>support@zamanhorology.pk</li>
+    <li>Mon–Sat · 11:00 AM – 8:00 PM</li>
+   </ul>
+ </div>
+</div>
+<div class="footer-bottom">
+  <span> © 2026 Zaman Horology. All rights reserved.</span>
+  <span>Prices in PKR · 2-Year Movement Warranty</span>
+</div>
+</div>
+</footer>
+</body>
+</html>
